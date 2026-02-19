@@ -1,0 +1,232 @@
+.planner-page {
+    padding-top: 120px;
+    padding-bottom: 80px;
+    min-height: 100vh;
+}
+
+.planner-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.planner-header-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    background: rgba(124, 92, 252, 0.15);
+    color: var(--accent-primary);
+    border-radius: var(--radius-lg);
+    margin-bottom: 20px;
+}
+
+.planner-header h1 {
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+
+.planner-header p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Layout */
+.planner-layout {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+/* Form */
+.planner-form {
+    padding: 32px;
+    position: sticky;
+    top: 100px;
+}
+
+.planner-form-title {
+    font-size: 1.2rem;
+    margin-bottom: 24px;
+    color: var(--text-primary);
+}
+
+.planner-field {
+    margin-bottom: 20px;
+}
+
+.planner-field label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+/* Chips */
+.planner-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.planner-chip {
+    padding: 8px 16px;
+    border-radius: var(--radius-full);
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    background: var(--bg-glass);
+    border: 1px solid var(--border-color);
+    transition: all var(--transition-fast);
+    cursor: pointer;
+}
+
+.planner-chip:hover {
+    border-color: var(--accent-primary);
+    color: var(--text-primary);
+}
+
+.planner-chip-active {
+    background: var(--gradient-btn);
+    color: white;
+    border-color: transparent;
+}
+
+/* Submit */
+.planner-submit {
+    width: 100%;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+.planner-submit:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.planner-loader {
+    animation: spin 1s linear infinite;
+}
+
+.planner-error {
+    color: var(--accent-tertiary);
+    font-size: 0.9rem;
+    margin-top: 12px;
+    text-align: center;
+}
+
+/* Result */
+.planner-empty,
+.planner-loading {
+    text-align: center;
+    padding: 80px 40px;
+}
+
+.planner-empty-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    background: rgba(124, 92, 252, 0.1);
+    color: var(--accent-primary);
+    border-radius: var(--radius-xl);
+    margin-bottom: 24px;
+}
+
+.planner-empty h3,
+.planner-loading h3 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+}
+
+.planner-empty p,
+.planner-loading p {
+    color: var(--text-secondary);
+    max-width: 400px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.planner-loading .spinner {
+    margin: 0 auto 20px;
+}
+
+/* Output */
+.planner-output {
+    padding: 32px;
+}
+
+.planner-output-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.planner-output-header h3 {
+    font-size: 1.2rem;
+}
+
+.planner-output-content {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+
+.planner-output-content h1,
+.planner-output-content h2,
+.planner-output-content h3 {
+    color: var(--text-primary);
+    margin: 20px 0 12px;
+}
+
+.planner-output-content h1 {
+    font-size: 1.5rem;
+}
+
+.planner-output-content h2 {
+    font-size: 1.3rem;
+}
+
+.planner-output-content h3 {
+    font-size: 1.1rem;
+}
+
+.planner-output-content strong {
+    color: var(--accent-primary);
+}
+
+.planner-output-content li {
+    padding: 4px 0 4px 16px;
+    position: relative;
+}
+
+.planner-output-content li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--accent-secondary);
+}
+
+@media (max-width: 900px) {
+    .planner-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .planner-form {
+        position: static;
+    }
+
+    .planner-header h1 {
+        font-size: 2rem;
+    }
+}

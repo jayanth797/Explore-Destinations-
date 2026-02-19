@@ -1,0 +1,260 @@
+.detail-not-found {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.detail-page {
+    padding-bottom: 60px;
+}
+
+/* Hero */
+.detail-hero {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+}
+
+.detail-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.detail-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(10, 10, 26, 1) 0%, rgba(10, 10, 26, 0.4) 50%, rgba(10, 10, 26, 0.2) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 48px;
+}
+
+.detail-back {
+    position: absolute;
+    top: 100px;
+    left: 24px;
+}
+
+.detail-hero-content {
+    margin-top: auto;
+}
+
+.detail-hero-content h1 {
+    font-size: 3.5rem;
+    margin: 12px 0 8px;
+}
+
+.detail-hero-country {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+/* Grid Layout */
+.detail-content {
+    margin-top: -20px;
+    position: relative;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 32px;
+    align-items: start;
+}
+
+/* Stats */
+.detail-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.detail-stat {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+}
+
+.detail-stat-value {
+    display: block;
+    font-weight: 700;
+    font-size: 1.1rem;
+    font-family: var(--font-display);
+}
+
+.detail-stat-label {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* Sections */
+.detail-section {
+    margin-bottom: 40px;
+}
+
+.detail-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+}
+
+.detail-section p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+/* Highlights */
+.detail-highlights {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.detail-highlight {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+}
+
+.detail-highlight-num {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    background: var(--gradient-btn);
+    border-radius: 50%;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: white;
+}
+
+.detail-plan-btn {
+    width: 100%;
+    justify-content: center;
+    margin-top: 8px;
+    font-size: 1.1rem;
+    padding: 18px;
+}
+
+/* Sidebar – Weather */
+.detail-sidebar {
+    position: sticky;
+    top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.detail-weather {
+    padding: 24px;
+}
+
+.detail-weather h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.detail-weather-loading {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.detail-weather-loading p {
+    color: var(--text-muted);
+    margin-top: 12px;
+    font-size: 0.9rem;
+}
+
+.detail-weather-error {
+    color: var(--accent-tertiary);
+    font-size: 0.9rem;
+}
+
+.detail-weather-main {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.detail-weather-main img {
+    width: 64px;
+    height: 64px;
+}
+
+.detail-weather-temp {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 2.2rem;
+    font-weight: 800;
+}
+
+.detail-weather-desc {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    text-transform: capitalize;
+}
+
+.detail-weather-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+}
+
+.detail-weather-detail {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.detail-weather-link {
+    justify-content: center;
+}
+
+@media (max-width: 900px) {
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-sidebar {
+        position: static;
+    }
+
+    .detail-hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .detail-hero {
+        height: 400px;
+    }
+
+    .detail-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-highlights {
+        grid-template-columns: 1fr;
+    }
+}
